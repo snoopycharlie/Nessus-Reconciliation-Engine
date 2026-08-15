@@ -173,7 +173,9 @@ def replay_event(
     in the full, correctly-ordered reconciliation", not a separate
     algorithm.
     """
-    states, audit_log, _ = replay_all(events)
+    replay_result = replay_all(events)
+    states = replay_result[0]
+    audit_log = replay_result[1]
 
     matching_source_event = next((e for e in events if e.event_id == event_id), None)
     if matching_source_event is None:

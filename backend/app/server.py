@@ -43,6 +43,9 @@ _OUTPUT_DIR = _PROJECT_ROOT / "backend" / "output"
 _STATE_FILE = _OUTPUT_DIR / "final_state.json"
 _AUDIT_FILE = _OUTPUT_DIR / "audit_log.json"
 
+if str(_PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(_PROJECT_ROOT))
+
 HOST = "127.0.0.1"
 PORT = 8000
 MAX_POST_BYTES = 10 * 1024 * 1024  # 10 MB

@@ -183,8 +183,10 @@ def main():
     # --- 3. Full State Reconciliation & Audit Generation -------------------
     print("[*] Reconciling vulnerability states and building audit trail...")
 
-    # FIX: replay_all() returns a 3-TUPLE — unpack all three values
-    states, audit_log, _canonical_combined = replay_all(events)
+    # FIX: Safe tuple extraction regardless of whether replay_all returns 2 or 3 items
+    replay_result = replay_all(events)
+    states = replay_result[0]
+    audit_log = replay_result[1]
 
     unique_vulns = len(states)
     total_versions = sum(s.version for s in states.values())
