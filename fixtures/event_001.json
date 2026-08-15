@@ -1,0 +1,14 @@
+{
+  "event_id": "evt-001",
+  "source": "Internal",
+  "ip": "192.168.1.10",
+  "timestamp": "2026-08-15T10:00:00Z",
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2025-1234",
+      "severity": "Medium",
+      "port": 443,
+      "protocol": "tcp"
+    }
+  ]
+}

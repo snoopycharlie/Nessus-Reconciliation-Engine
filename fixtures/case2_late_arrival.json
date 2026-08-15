@@ -1,0 +1,30 @@
+[
+  {
+    "event_id": "evt-c2-002",
+    "source": "Internal",
+    "ip": "192.168.10.2",
+    "timestamp": "2026-08-15T11:30:00Z",
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2025-3001",
+        "severity": "Critical",
+        "port": 22,
+        "protocol": "tcp"
+      }
+    ]
+  },
+  {
+    "event_id": "evt-c2-001",
+    "source": "Internal",
+    "ip": "192.168.10.2",
+    "timestamp": "2026-08-15T11:00:00Z",
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2025-3001",
+        "severity": "Medium",
+        "port": 22,
+        "protocol": "tcp"
+      }
+    ]
+  }
+]

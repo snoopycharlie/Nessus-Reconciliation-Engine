@@ -1,0 +1,72 @@
+[
+  {
+    "event_id": "evt-c4-001",
+    "source": "Internal",
+    "ip": "192.168.10.4",
+    "timestamp": "2026-08-15T07:00:00Z",
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2025-5003",
+        "severity": "Medium",
+        "port": 443,
+        "protocol": "tcp"
+      }
+    ]
+  },
+  {
+    "event_id": "evt-c4-002",
+    "source": "External",
+    "ip": "192.168.10.4",
+    "timestamp": "2026-08-15T07:10:00Z",
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2025-5003",
+        "severity": "Critical",
+        "port": 443,
+        "protocol": "tcp"
+      }
+    ]
+  },
+  {
+    "event_id": "evt-c4-003",
+    "source": "Internal",
+    "ip": "192.168.10.4",
+    "timestamp": "2026-08-15T07:15:00Z",
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2025-5003",
+        "severity": "High",
+        "port": 443,
+        "protocol": "tcp"
+      }
+    ]
+  },
+  {
+    "event_id": "evt-c4-004",
+    "source": "Internal",
+    "ip": "192.168.10.4",
+    "timestamp": "2026-08-15T07:05:00Z",
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2025-5005",
+        "severity": "Low",
+        "port": 8080,
+        "protocol": "udp"
+      }
+    ]
+  },
+  {
+    "event_id": "evt-c4-005",
+    "source": "External",
+    "ip": "192.168.10.4",
+    "timestamp": "2026-08-15T07:12:00Z",
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2025-5005",
+        "severity": "High",
+        "port": 8080,
+        "protocol": "udp"
+      }
+    ]
+  }
+]
